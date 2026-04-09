@@ -1,0 +1,312 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Vero Roofing</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,700&amp;family=Inter:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#4d4637",
+                    "tertiary-fixed": "#e2e2e2",
+                    "inverse-surface": "#e4e2e4",
+                    "on-tertiary-container": "#3e4041",
+                    "secondary": "#c8c6c8",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "outline": "#99907e",
+                    "surface-tint": "#e6c364",
+                    "surface-container-lowest": "#0e0e10",
+                    "on-error": "#690005",
+                    "primary-fixed": "#ffe08f",
+                    "on-secondary-fixed-variant": "#474649",
+                    "secondary-fixed": "#e4e2e4",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "tertiary-container": "#abacac",
+                    "on-error-container": "#ffdad6",
+                    "surface-container": "#1f1f21",
+                    "primary": "#e6c364",
+                    "primary-container": "#c9a84c",
+                    "on-primary": "#3d2e00",
+                    "background": "#131315",
+                    "surface-container-highest": "#353437",
+                    "on-surface-variant": "#d0c5b2",
+                    "on-secondary-container": "#b6b4b7",
+                    "on-surface": "#e4e2e4",
+                    "on-primary-fixed-variant": "#584400",
+                    "on-secondary": "#303032",
+                    "on-primary-container": "#503d00",
+                    "error": "#ffb4ab",
+                    "on-primary-fixed": "#241a00",
+                    "on-tertiary": "#2f3131",
+                    "inverse-on-surface": "#303032",
+                    "surface-container-high": "#2a2a2c",
+                    "secondary-fixed-dim": "#c8c6c8",
+                    "surface-container-low": "#1b1b1d",
+                    "tertiary": "#c7c7c7",
+                    "primary-fixed-dim": "#e6c364",
+                    "on-background": "#e4e2e4",
+                    "surface": "#131315",
+                    "surface-variant": "#353437",
+                    "inverse-primary": "#755b00",
+                    "error-container": "#93000a",
+                    "on-secondary-fixed": "#1b1b1d",
+                    "surface-dim": "#131315",
+                    "surface-bright": "#39393b",
+                    "secondary-container": "#474649"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Inter", "sans-serif"],
+                    "label": ["Inter", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            background-color: rgba(19, 19, 21, 0.85);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(19, 19, 21, 0.4), rgba(19, 19, 21, 1));
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .nav-link { color: #f5f5f5; transition: color 0.2s; }
+        .nav-link:hover { color: #e6c364; }
+        .nav-link.active { color: #e6c364; border-bottom: 2px solid #e6c364; padding-bottom: 2px; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scale-98-active-on-click:active { transform: scale(0.98); }
+        .flat-monolith-layering { box-shadow: 0 4px 30px rgba(0,0,0,0.5); }
+        .tonal-shift-bg-surface-container-low { background-color: #1b1b1d; }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TOPBAR -->
+<div class="sticky top-0 z-[60] bg-[#0e0e10] border-b border-[#4d4637]/10">
+<div class="max-w-screen-2xl mx-auto px-8 h-10 flex justify-between items-center text-[11px] font-medium tracking-widest uppercase text-[#c8c6c8]">
+<span class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 bg-[#e6c364] rounded-full animate-pulse"></span>
+Serving Homeowners &amp; Businesses Across South Florida
+</span>
+</div>
+</div>
+<!-- NAV -->
+<nav class="fixed top-10 w-full z-50 glass-nav">
+<div class="flex justify-between items-center px-8 h-20 max-w-screen-2xl mx-auto">
+<a class="text-2xl font-serif tracking-tight text-[#e6c364]" href="index.html">Vero Roofing</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="nav-link text-sm" href="index.html">Home</a>
+<a class="nav-link text-sm" href="services.html">Services</a>
+<a class="nav-link text-sm" href="gallery.html">Gallery</a>
+<a class="nav-link text-sm" href="about.html">About</a>
+<a class="nav-link text-sm" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#e6c364] cursor-pointer">location_on</span>
+<button class="md:hidden material-symbols-outlined text-[#e4e2e4]" id="mobile-menu-btn">menu</button>
+</div>
+</div>
+<div id="mobile-menu" class="hidden md:hidden glass-nav border-t border-[#4d4637]/10">
+<div class="px-8 py-6 flex flex-col gap-4">
+<a class="text-[#f5f5f5] hover:text-[#e6c364] transition-colors text-sm py-2" href="index.html">Home</a>
+<a class="text-[#f5f5f5] hover:text-[#e6c364] transition-colors text-sm py-2" href="services.html">Services</a>
+<a class="text-[#f5f5f5] hover:text-[#e6c364] transition-colors text-sm py-2" href="gallery.html">Gallery</a>
+<a class="text-[#f5f5f5] hover:text-[#e6c364] transition-colors text-sm py-2" href="about.html">About</a>
+<a class="text-[#f5f5f5] hover:text-[#e6c364] transition-colors text-sm py-2" href="contact.html">Contact</a>
+</div>
+</div>
+</nav>
+<!-- TopAppBar -->
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-center justify-center overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 opacity-40">
+<img class="w-full h-full object-cover" data-alt="dramatic architectural shot of a modern slate roof with sharp lines and dark textures under a moody grey sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXs1R3qUCzHfT2CqRgTvxKVkGSG0kPiQkaDIUUPxMxychNZ9F1nLqncIK-2KkeSsnHwsf7lv0qxrrUD-ig1QwyCrDCdyYJ8LAZWfPhaN42lec5AbMC5NhcTAt509EB17a5VU20CYrDFIc_vTFx_tHURq5Cw--8RSiBfy-N0f12HkaBcptRLIhepoIKSBkRlEc8PBLseYoJakDhZyU40zbMdEe_UBKKp6dIOATRNMoh_vzbeD-W6brD5hBsczOutWF6_fXBb0KQN8Y"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="relative z-10 text-center px-6 max-w-4xl">
+<h1 class="font-headline text-5xl md:text-7xl text-primary mb-6 tracking-tight">Architectural Integrity. <br/>Permanent Protection.</h1>
+<p class="text-secondary text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto">
+                    From bespoke residential heritage restorations to intricate modern estates, Vero Roofing defines the standard of structural excellence.
+                </p>
+</div>
+</section>
+<!-- Services Bento Grid -->
+<section class="py-24 px-8 max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Residential Roofing -->
+<div class="md:col-span-8 bg-surface-container-low group overflow-hidden relative min-h-[500px]">
+<div class="absolute inset-0 transition-transform duration-700 group-hover:scale-105 opacity-50">
+<img class="w-full h-full object-cover" data-alt="luxury residential home with high-end architectural shingles and clean gable lines in a manicured suburban setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD94vLDX-fipS_6fY0VwJyncmIyNYWnSPpBtjns9FKRrnkVaS4SazcnJ2AdSLdZJUQA4Ft_0Jo0hKUXu1i_ZzAQWuAlED0j3Ra7lu73UBDUXnZeUtvniRfBHuD87O7oI4ySBe-OgVm5cVX-WGLExfYMXzAvoXT9n3BITK4QZJfqKfQic_i5ilnMlNkR37pRSzWhAahnSNoIEx_gcnrF4idBXSnaW4h1RRql--20leQGw7X1iYX6p6awPbv5raWNDAt1jyVKTq1S3Sk"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-background to-transparent"></div>
+<div class="relative h-full p-12 flex flex-col justify-end max-w-xl">
+<span class="text-primary text-xs tracking-[0.3em] font-bold mb-4 uppercase">Excellence in Craft</span>
+<h2 class="font-headline text-4xl text-on-surface mb-6 leading-tight">Residential Roofing</h2>
+<p class="text-secondary mb-8 leading-relaxed font-light">
+                            We treat every home as a legacy project. Our residential solutions utilize premium materials designed to withstand the elements while elevating your home's architectural profile.
+                        </p>
+<div class="flex items-center gap-6">
+<button class="bg-primary text-on-primary px-8 py-3 font-medium transition-all hover:bg-primary-container text-sm">REQUEST QUOTE</button>
+<a class="text-primary flex items-center gap-2 group/link" href="#">
+<span class="text-sm font-medium tracking-wide">VIEW GALLERY</span>
+<span class="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Inspections -->
+<div class="md:col-span-4 bg-surface-container p-12 flex flex-col justify-between border-b-2 border-outline-variant/20">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-8">troubleshoot</span>
+<h2 class="font-headline text-3xl text-on-surface mb-6">Expert Inspections</h2>
+<p class="text-secondary leading-relaxed font-light mb-8">
+                            Precision analysis of your roof's integrity using thermal imaging and high-resolution drone mapping.
+                        </p>
+</div>
+<ul class="space-y-4 text-sm text-on-surface/80 border-t border-outline-variant/20 pt-8">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Detailed Structural Reports</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Storm Damage Assessment</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Insurance Liaison Support</li>
+</ul>
+</div>
+<!-- Roof Repairs & Tarping -->
+<div class="md:col-span-12 bg-surface-container-low group overflow-hidden relative min-h-[400px]">
+<div class="absolute inset-0 transition-transform duration-700 group-hover:scale-105 opacity-30">
+<img class="w-full h-full object-cover" data-alt="close-up of professional roofing tools and specialized repairs being made to a slate roof under golden hour light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYW29cHyWHhoPaFJ3P4yN8J0y8Wix1Ejbn8FQhCw3-MzLv5Q3-FZv2ajGCPgc_uU1MJQ2z7XKW7hzdxKy_sFAnbVaP4mSQJnXQVxGJhr1FBhomcgCobeUGtkw5Aq6R7XwTxJ4PuQePqACxqCZMBO6O6aT0M9y7JEf_egxgmmQTgTItIwMZSTXd0n0GQWhiOShAvj9T_AJuIFu3DEjBxOv8_FilWSaIRXJ9vcTcCyXHG5Wu3c_5lkhUEn_OWcG2HZBAvWm4unf6M7M"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+<div class="relative h-full p-12 flex flex-col justify-end">
+<div class="grid md:grid-cols-2 gap-12">
+<div>
+<h3 class="font-headline text-3xl text-on-surface mb-4">Precision Repairs</h3>
+<p class="text-secondary font-light text-base leading-relaxed">Leak detection, shingle replacement, and flashing restoration executed with surgical precision to extend your roof's lifecycle.</p>
+</div>
+<div>
+<h3 class="font-headline text-3xl text-primary mb-4">Emergency Tarping</h3>
+<p class="text-secondary font-light text-base leading-relaxed">Immediate response for storm damage. We provide rapid-response structural mitigation to protect your interior assets.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="bg-surface-container-lowest py-24">
+<div class="max-w-screen-xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="text-primary text-xs tracking-[0.3em] font-bold mb-4 block uppercase">Our Methodology</span>
+<h2 class="font-headline text-5xl text-on-surface">The Vero Protocol</h2>
+</div>
+<p class="text-secondary max-w-sm font-light leading-relaxed">A systematic approach to ensuring every square inch of your roof meets our architectural standard.</p>
+</div>
+<div class="grid md:grid-cols-4 gap-1">
+<div class="bg-surface-container p-10 hover:bg-surface-container-high transition-colors">
+<span class="text-5xl font-headline text-outline-variant/30 mb-8 block">01</span>
+<h4 class="text-primary font-bold mb-4 uppercase tracking-tighter">Consultation</h4>
+<p class="text-on-surface/70 text-sm leading-relaxed">In-depth analysis of site conditions, material requirements, and long-term goals.</p>
+</div>
+<div class="bg-surface-container p-10 hover:bg-surface-container-high transition-colors">
+<span class="text-5xl font-headline text-outline-variant/30 mb-8 block">02</span>
+<h4 class="text-primary font-bold mb-4 uppercase tracking-tighter">Specification</h4>
+<p class="text-on-surface/70 text-sm leading-relaxed">Curating the perfect blend of structural integrity and aesthetic alignment for the project.</p>
+</div>
+<div class="bg-surface-container p-10 hover:bg-surface-container-high transition-colors">
+<span class="text-5xl font-headline text-outline-variant/30 mb-8 block">03</span>
+<h4 class="text-primary font-bold mb-4 uppercase tracking-tighter">Execution</h4>
+<p class="text-on-surface/70 text-sm leading-relaxed">White-glove installation managed by master craftsmen with obsessive attention to detail.</p>
+</div>
+<div class="bg-surface-container p-10 hover:bg-surface-container-high transition-colors">
+<span class="text-5xl font-headline text-outline-variant/30 mb-8 block">04</span>
+<h4 class="text-primary font-bold mb-4 uppercase tracking-tighter">Certification</h4>
+<p class="text-on-surface/70 text-sm leading-relaxed">Final 50-point inspection and issuance of our industry-leading performance pledge.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="relative py-32 px-8 overflow-hidden">
+<div class="absolute inset-0 bg-surface-container-high">
+<img class="w-full h-full object-cover mix-blend-overlay opacity-20" data-alt="abstract architectural background featuring clean lines of metal roofing textures and subtle shadows for a premium feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqO7ZsM1R4PDQqjZv4umYK_Y7eJTSvAmmA-U9VjFeESFRVLieSlyVjGIwvPMLhsOXpWAd3ZooJZ20ePYCHA4D5hgOnXBy7qex9DSnaS5ShS0kbyOI2YBoi8Sqno5BJkAaOLNJ8NkVEGS9OV-kqLlzNgk70RR-yUpxLRIGRpGq45zqQfhe8IxlWnuttJgNifLxUhjVlj6OTakn-KGNCfCVE-6xrkZHjz8atp9xzl9Je1w4I87-zAfHRTxTNMQTODE4Np0Q9Eb0D67M"/>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto text-center">
+<h2 class="font-headline text-4xl md:text-6xl text-on-surface mb-8">Ready to Elevate Your Perspective?</h2>
+<p class="text-secondary text-lg font-light mb-12 max-w-2xl mx-auto">
+                    Consult with our architectural specialists today to begin your journey toward a permanent roofing solution.
+                </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="bg-primary text-on-primary px-12 py-4 font-bold tracking-widest text-sm hover:translate-y-[-2px] transition-transform">SCHEDULE A FREE ANALYSIS</button>
+<button class="text-[#f5f5f5] px-12 py-4 border border-[#f5f5f5]/20 font-bold tracking-widest text-sm hover:bg-white/5 transition-all">SPEAK WITH AN EXPERT</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#131315] w-full pt-16 pb-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-screen-2xl mx-auto">
+<div class="col-span-1">
+<a class="text-3xl font-serif text-[#e6c364] mb-4 block" href="index.html">Vero Roofing</a>
+<p class="text-[#c8c6c8] text-sm font-light leading-relaxed mb-6">Providing architectural excellence and structural integrity to South Florida's most prestigious properties.</p>
+</div>
+<div>
+<h5 class="text-[#e4e2e4] font-bold text-sm uppercase tracking-widest mb-8">Solutions</h5>
+<ul class="space-y-4">
+<li><a class="text-[#c8c6c8] hover:text-white hover:translate-x-1 transition-all text-sm block" href="services.html">Residential Solutions</a></li>
+<li><a class="text-[#c8c6c8] hover:text-white hover:translate-x-1 transition-all text-sm block" href="services.html">Roof Repairs</a></li>
+<li><a class="text-[#c8c6c8] hover:text-white hover:translate-x-1 transition-all text-sm block" href="services.html">Emergency Tarping</a></li>
+<li><a class="text-[#c8c6c8] hover:text-white hover:translate-x-1 transition-all text-sm block" href="services.html">Inspection Services</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#e4e2e4] font-bold text-sm uppercase tracking-widest mb-8">Experience</h5>
+<ul class="space-y-4">
+<li><a class="text-[#c8c6c8] hover:text-white hover:translate-x-1 transition-all text-sm block" href="gallery.html">Material Gallery</a></li>
+<li><a class="text-[#c8c6c8] hover:text-white hover:translate-x-1 transition-all text-sm block" href="about.html">Our Story</a></li>
+<li><a class="text-[#c8c6c8] hover:text-white hover:translate-x-1 transition-all text-sm block" href="#">Privacy Policy</a></li>
+<li><a class="text-[#c8c6c8] hover:text-white hover:translate-x-1 transition-all text-sm block" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#e4e2e4] font-bold text-sm uppercase tracking-widest mb-8">Contact</h5>
+<p class="text-[#c8c6c8] text-sm font-light mb-4">Serving South Florida</p>
+<a href="contact.html" class="inline-block bg-[#e6c364] text-[#3d2e00] px-6 py-3 text-xs font-bold uppercase tracking-widest hover:bg-[#c9a84c] transition-all">Get In Touch</a>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-[#4d4637]/10 px-12 max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-center text-[10px] uppercase tracking-[0.2em] text-[#99907e]">
+<p>Â© 2024 Vero Roofing. Architectural Excellence in Roofing.</p>
+<p>License #CGC1234567 &bull; Bonded &amp; Insured</p>
+</div>
+</footer>
+<script>
+(function() {
+    var page = window.location.pathname.split('/').pop() || 'index.html';
+    if (!page || page === '') page = 'index.html';
+    document.querySelectorAll('.nav-link').forEach(function(a) {
+        if (a.getAttribute('href') === page) a.classList.add('active');
+    });
+    var btn = document.getElementById('mobile-menu-btn');
+    var menu = document.getElementById('mobile-menu');
+    if (btn && menu) {
+        btn.addEventListener('click', function() { menu.classList.toggle('hidden'); });
+    }
+})();
+</script>
+</body></html>
